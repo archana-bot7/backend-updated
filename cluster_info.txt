@@ -1,0 +1,6 @@
+NODES:
+ac-v25cqa8-shard-00-02.fox2alt.mongodb.net:27017
+ac-v25cqa8-shard-00-00.fox2alt.mongodb.net:27017
+ac-v25cqa8-shard-00-01.fox2alt.mongodb.net:27017
+TXT:
+authSource=admin&replicaSet=atlas-ozj8yi-shard-0
